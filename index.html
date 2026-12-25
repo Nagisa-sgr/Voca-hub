@@ -6,7 +6,28 @@
   <title>韓国語単語学習</title>
 </head>
 <body>
-  <h1>こんにちは</h1>
-  <p>안녕하세요</p>
+  <header>
+   <h1>韓国語単語学習</h1>
+   <nav>
+     <button data-screen="List">単語一覧</button>
+     <button data-screen="add">単語登録</button>
+     <button data-screen="quiz">出題</button> 
+   </nav>
+  </header>
+  <main>
+    <section id="List" class="screen">
+      <h2>単語一覧</h2>
+      <p>ここに登録した単語が並びます。</p>
+    </section>
+    <section id="add" class="screen">
+      <h2>単語登録</h2>
+      <p>ここで単語を登録します。</p>
+    </section>
+    <section id="quiz" class="screen">
+      <h2>出題</h2>
+      <p>ここで出題します。</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
 </body>
 </html>
